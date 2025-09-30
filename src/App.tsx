@@ -1,5 +1,11 @@
+import TaskSystem from "./components/TaskSystem";
+
 const App = () => {
-  return <div>App</div>;
+  return (
+    <>
+      <TaskSystem />
+    </>
+  );
 };
 
 export default App;

@@ -10,7 +10,7 @@ const TaskSystem = () => {
         <div>
           <TaskHeader />
         </div>
-        <div className="flex gap-2">
+        <div className="flex flex-col md:flex-row gap-2 ">
           <MainBoard />
           <CardDetails />
         </div>

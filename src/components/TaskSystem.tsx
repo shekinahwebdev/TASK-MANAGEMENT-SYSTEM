@@ -1,10 +1,19 @@
 import Layout from "@/app/Layout";
+import MainBoard from "./MainBoard";
+import TaskHeader from "./layout/TaskHeader";
+import CardDetails from "./CardDetails";
 
 const TaskSystem = () => {
   return (
     <Layout>
-      <div className="p-4 text-[#8384b2] flex relative">
-        <h1 className="text-2xl font-bold">Task Board</h1>
+      <div className="text-[#8384b2] flex flex-col justify-between gap-10">
+        <div>
+          <TaskHeader />
+        </div>
+        <div className="flex gap-2">
+          <MainBoard />
+          <CardDetails />
+        </div>
       </div>
     </Layout>
   );

@@ -42,8 +42,8 @@ const items = [
 
 export function AppSidebar() {
   return (
-    <Sidebar className="absolute rounded-xl border border-blue-400/30">
-      <SidebarContent className="text-[#8384b2] bg-[linear-gradient(to_bottom,#020107,#221428,#131136,#110a29)] backdrop-blur-md rounded-xl shadow-inner">
+    <Sidebar className="absolute h-full">
+      <SidebarContent className=" pl-3 text-[#8384b2]">
         <SidebarGroup>
           <SidebarGroupLabel className="text-[#8384b2] text-2xl mt-3 mb-4">
             TrackIt
@@ -54,8 +54,8 @@ export function AppSidebar() {
                 <SidebarMenuItem key={item.title}>
                   <SidebarMenuButton asChild>
                     <a href={item.url}>
-                      <item.icon />
-                      <span>{item.title}</span>
+                      <item.icon className="!w-4 !h-4" />
+                      <span className="text-xl">{item.title}</span>
                     </a>
                   </SidebarMenuButton>
                 </SidebarMenuItem>
